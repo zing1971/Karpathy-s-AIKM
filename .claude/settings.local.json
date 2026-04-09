@@ -13,7 +13,10 @@
       "Bash(\"/c/Program Files/GitHub CLI/gh.exe\" auth status)",
       "Bash(\"/c/Program Files/GitHub CLI/gh.exe\" repo edit --default-branch main)",
       "Bash(grep -E '\\\\.\\(md|pdf\\)$')",
-      "Bash(grep '\\\\.md$')"
+      "Bash(grep '\\\\.md$')",
+      "Bash(grep -v \"^assets$\")",
+      "Skill(commit-commands:commit-push-pr)",
+      "Skill(commit-commands:commit-push-pr:*)"
     ]
   }
 }
